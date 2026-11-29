@@ -1,5 +1,4 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
-import ExploreContainer from '../components/ExploreContainer';
+import { IonContent, IonHeader, IonItem, IonLabel, IonList, IonPage, IonTitle, IonToolbar } from '@ionic/react';
 import './Tab2.css';
 
 const Tab2: React.FC = () => {
@@ -16,7 +15,26 @@ const Tab2: React.FC = () => {
             <IonTitle size="large">Tab 2</IonTitle>
           </IonToolbar>
         </IonHeader>
-        <ExploreContainer name="Tab 2 page" />
+        <IonList>
+          <IonItem>
+            <IonLabel>Miguel</IonLabel>
+          </IonItem>
+          <IonItem>
+            <IonLabel>Arthur</IonLabel>
+          </IonItem>
+          <IonItem>
+            <IonLabel>Heitor</IonLabel>
+          </IonItem>
+          <IonItem>
+            <IonLabel>Alice</IonLabel>
+          </IonItem>
+          <IonItem>
+            <IonLabel>Helena</IonLabel>
+          </IonItem>
+          <IonItem>
+            <IonLabel>Laura</IonLabel>
+          </IonItem>
+        </IonList>
       </IonContent>
     </IonPage>
   );
