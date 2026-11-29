@@ -1,0 +1,13 @@
+.contact-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.contact-avatar span {
+  line-height: 1;
+}

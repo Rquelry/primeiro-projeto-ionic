@@ -9,8 +9,9 @@ import {
   IonCardHeader,
   IonCardSubtitle,
   IonCardTitle,
+  IonAvatar,
 } from "@ionic/react";
-import ExploreContainer from "../components/ExploreContainer";
+import profilePhoto from "../../me.jpg";
 import "./Tab1.css";
 
 const Tab1: React.FC = () => {
@@ -18,23 +19,27 @@ const Tab1: React.FC = () => {
     <IonPage>
       <IonHeader>
         <IonToolbar>
-          <IonTitle>Tab 1</IonTitle>
+          <IonTitle>Apresentação</IonTitle>
         </IonToolbar>
       </IonHeader>
-      <IonContent fullscreen>
+      <IonContent className="portfolio-content" fullscreen>
         <IonHeader collapse="condense">
           <IonToolbar>
-            <IonTitle size="large">Tab 1</IonTitle>
+            <IonTitle size="large">Apresentação</IonTitle>
           </IonToolbar>
         </IonHeader>
-        <ExploreContainer name="Tab 1 page" />
-        <IonCard>
-          <IonCardHeader>
-            <IonCardTitle>Titulo do Cartão</IonCardTitle>
-            <IonCardSubtitle>Sub</IonCardSubtitle>
+        <IonCard className="portfolio-card">
+          <IonCardHeader className="portfolio-card-header">
+            <IonAvatar className="portfolio-avatar">
+              <img src={profilePhoto} alt="Foto de Raquelry" />
+            </IonAvatar>
+            <IonCardTitle>Olá, eu sou Raquelry!</IonCardTitle>
+            <IonCardSubtitle>Estudante de Engenharia de Software</IonCardSubtitle>
           </IonCardHeader>
-
-          <IonCardContent>Pequena descrição do cartão</IonCardContent>
+          <IonCardContent>
+            Sou estudante de Engenharia de Software. Atualmente, estou focando meus estudos na área de
+            desenvolvimento de software front-end.
+          </IonCardContent>
         </IonCard>
       </IonContent>
     </IonPage>
